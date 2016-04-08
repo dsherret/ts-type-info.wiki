@@ -1,4 +1,4 @@
-## Supported
+## Implemented
 
 Taking a look at [the definition file](https://github.com/dsherret/ts-type-info/blob/master/ts-type-info.d.ts) helps.
 

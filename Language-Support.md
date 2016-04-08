@@ -28,9 +28,9 @@
 
 ## Unsupported
 
-- Property destructuring [#31](../issues/31)
-- Multiple function signatures - [#114](../issues/114)
-- Async [#55](../issues/55)
-- Item order [#113](../issues/113)
+- Property destructuring ([#31](../issues/31))
+- Multiple function signatures ([#114](../issues/114))
+- Async ([#55](../issues/55))
+- Item order ([#113](../issues/113))
 
 If there's something you really want then open up an [issue](https://github.com/dsherret/ts-type-info/issues) on github or help contribute!

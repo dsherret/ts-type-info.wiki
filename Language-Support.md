@@ -1,5 +1,5 @@
-Supported
-=========
+## Supported
+
 * Call signatures
 * Class
     * Type parameters
@@ -26,8 +26,8 @@ Supported
 * Namespaces / modules
 * Variables
 
-Unsupported
-===========
+## Unsupported
+
 - Property destructuring [#31](../issues/31)
 - Multiple function signatures - [#114](../issues/114)
 - Async [#55](../issues/55)

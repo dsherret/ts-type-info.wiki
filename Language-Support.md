@@ -33,7 +33,7 @@ Taking a look at [the definition file](https://github.com/dsherret/ts-type-info/
 * Namespaces / modules
 * Variables
 
-## Unsupported
+## TODO
 
 - Property destructuring ([#31](../issues/31))
 - Multiple function signatures ([#114](../issues/114))

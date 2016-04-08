@@ -1,6 +1,11 @@
 ## Supported
 
+Taking a look at [the definition file](https://github.com/dsherret/ts-type-info/blob/master/ts-type-info.d.ts) helps.
+
 * Call signatures
+    * Type parameters
+    * Parameters
+    * Return type
 * Class
     * Type parameters
     * Extends
@@ -9,6 +14,8 @@
     * Methods / Static methods
     * Properties / Static methods
 * Decorators
+    * Name
+    * Arguments
 * Enums
     * Members
 * Functions

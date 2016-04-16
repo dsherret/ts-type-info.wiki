@@ -1,0 +1,35 @@
+## TsTypeInfo 2.0
+
+### Breaking Changes
+
+* #104 - Removed parent property to reduce complexity 
+* #115 - FileDefinition.defaultExport -> FileDefinition.defaultExportExpression
+* #109 - Using code-block-writer 3.0 - The writer now adds the appropriate indentation when passing it a newline
+* #108 - Throw error when someone specifies a file that doesn't exist
+
+## New Features
+
+#### Manipulation Methods
+
+There are a lot more manipulation methods now. For example: `addInterfaces`, `addArguments`, and `addClasses` to only name a few.
+
+```typescript
+function.addParameters({
+    name: "myFirstParameter",
+    type: "string"
+}, {
+    name: "mySecondParameter",
+    type: "number[]"
+    isRestParameter: true
+});
+```
+
+#### `get[Def]` Methods
+
+Most objects now have `get[Def]` methods. For example:
+
+```typescript
+const myClass = file.getClass("MyClass");
+// or
+const firstClassWithThreeMethods = file.getClass(c => c.methods.length === 3);
+```

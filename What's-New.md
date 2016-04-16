@@ -14,7 +14,7 @@
 There are a lot more manipulation methods now. For example: `addInterfaces`, `addArguments`, and `addClasses` to only name a few.
 
 ```typescript
-function.addParameters({
+myFunction.addParameters({
     name: "myFirstParameter",
     type: "string"
 }, {

@@ -1,3 +1,12 @@
+## TsTypeInfo 2.1
+
+* Multiple function signature support
+* Interface index signatures
+* Interface call signatures
+* Improved writing
+
+[Issues](../issues?q=milestone%3A"Version+2.1"+is%3Aclosed)
+
 ## TsTypeInfo 2.0
 
 ### Breaking Changes

@@ -39,7 +39,6 @@ Taking a look at [the definition file](https://github.com/dsherret/ts-type-info/
 ## TODO
 
 - Property destructuring ([#31](../issues/31))
-- Multiple function signatures ([#114](../issues/114))
 - Async ([#55](../issues/55))
 - Item order ([#113](../issues/113))
 

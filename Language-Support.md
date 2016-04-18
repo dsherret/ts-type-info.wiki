@@ -22,11 +22,14 @@ Taking a look at [the definition file](https://github.com/dsherret/ts-type-info/
     * Type parameters
     * Return types
     * Parameters
+    * Overload signatures
 * Import / re-export statements
 * Interface
     * Type parameters
     * Extends
     * New signatures
+    * Call signatures
+    * Index signatures
     * Methods
     * Properties
 * TypeAliases

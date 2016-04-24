@@ -1,3 +1,9 @@
+## TsTypeInfo 2.2
+
+* Added ability to bind writing methods in manipulation methods
+
+[Issues](../issues?q=milestone%3A"Version+2.2"+is%3Aclosed)
+
 ## TsTypeInfo 2.1
 
 * Multiple function signature support

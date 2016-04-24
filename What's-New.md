@@ -22,7 +22,7 @@
 * [#109](../issues/109) - Using code-block-writer 3.0 - The writer now adds the appropriate indentation when passing it a newline
 * [#108](../issues/108) - Throw error when someone specifies a file that doesn't exist
 
-## New Features
+### New Features
 
 #### Manipulation Methods
 

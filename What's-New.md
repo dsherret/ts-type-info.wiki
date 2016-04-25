@@ -1,6 +1,8 @@
 ## TsTypeInfo 2.2
 
 * Added ability to bind writing methods in manipulation methods
+* Fix thrown errors' message property (2.2.1)
+* Fix error when calling createFile with no parameters (2.2.2)
 
 [Issues](../issues?q=milestone%3A"Version+2.2"+is%3Aclosed)
 

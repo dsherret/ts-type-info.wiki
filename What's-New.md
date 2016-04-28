@@ -1,3 +1,15 @@
+## TsTypeInfo 2.3
+
+* `async` keyword
+* Tuple types
+* FileNotFound displays absolute path
+* Write get and set accessors
+* Write imports and re-exports
+* Support `import "./name";`
+* Support star import with default import
+
+[Issues](../issues?q=milestone%3A"Version+2.3"+is%3Aclosed)
+
 ## TsTypeInfo 2.2
 
 * Added ability to bind writing methods in manipulation methods

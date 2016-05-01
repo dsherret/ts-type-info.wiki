@@ -1,9 +1,21 @@
 ## TsTypeInfo 2.4
 
-* `TypeDefinition`: `getCallSignature`, `getDefinition`, `getProperty`, `getTypeArgument`
-* `TypeExpressionDefinition`: `getType`
-* `ImportDefinition`: `addNamedImports`, `setDefaultImport`, `getNamedImport`, `getStarImport`
-* `ReExportDefinition`: `addNamedExports`, `getNamedExport`, `getStarExport` 
+* `TypeDefinition`
+    * `getCallSignature`
+    * `getDefinition`
+    * `getProperty`
+    * `getTypeArgument`
+* `TypeExpressionDefinition`
+    * `getType`
+* `ImportDefinition`
+    * `addNamedImports`
+    * `setDefaultImport`
+    * `getNamedImport`
+    * `getStarImport`
+* `ReExportDefinition`
+    * `addNamedExports`
+    * `getNamedExport`
+    * `getStarExport` 
 
 [Issues](../issues?q=milestone%3A"Version+2.4"+is%3Aclosed)
 

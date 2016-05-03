@@ -1,3 +1,47 @@
+## TsTypeInfo 2.5
+
+Added all these functions:
+
+* `createCallSignature`
+* `createCallSignatureParameter`
+* `createClass`
+* `createClassConstructor`
+* `createClassConstructorParameter`
+* `createClassMethod`
+* `createClassMethodParameter`
+* `createClassProperty`
+* `createClassStaticMethod`
+* `createClassStaticMethodParameter`
+* `createClassStaticProperty`
+* `createDecorator`
+* `createEnum`
+* `createEnumMember`
+* `createFile` -- already done
+* `createFunction`
+* `createFunctionParameter`
+* `createImport`
+* `createIndexSignature`
+* `createInterface`
+* `createInterfaceMethod`
+* `createInterfaceMethodParameter`
+* `createInterfaceProperty`
+* `createNamespace`
+* `createReExport`
+* `createTypeAlias`
+* `createVariable`
+
+It allows for definitions to be created. For example:
+
+```typescript
+import {createVariable} from "ts-type-info";
+
+const variable = createVariable({ name: "myName", type: "string" });
+
+variable.write(); // outputs: let variable: string;
+```
+
+[Issues](../issues?q=milestone%3A"Version+2.5"+is%3Aclosed)
+
 ## TsTypeInfo 2.4
 
 * `TypeDefinition`

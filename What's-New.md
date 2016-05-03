@@ -35,9 +35,9 @@ It allows for code like the following:
 ```typescript
 import {createVariable} from "ts-type-info";
 
-const variable = createVariable({ name: "myName", type: "string" });
+const myVar = createVariable({ name: "myVar", type: "string" });
 
-variable.write(); // outputs: let variable: string;
+myVar.write(); // outputs: let myVar: string;
 ```
 
 [Issues](../issues?q=milestone%3A"Version+2.5"+is%3Aclosed)

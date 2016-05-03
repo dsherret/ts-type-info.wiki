@@ -37,7 +37,7 @@ import {createVariable} from "ts-type-info";
 
 const myVar = createVariable({ name: "myVar", type: "string" });
 
-myVar.write(); // outputs: let myVar: string;
+console.log(myVar.write()); // outputs: let myVar: string;
 ```
 
 [Issues](../issues?q=milestone%3A"Version+2.5"+is%3Aclosed)

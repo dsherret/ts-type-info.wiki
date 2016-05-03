@@ -30,7 +30,7 @@ Added all these functions:
 * `createTypeAlias`
 * `createVariable`
 
-It allows for definitions to be created. For example:
+It allows for code like the following:
 
 ```typescript
 import {createVariable} from "ts-type-info";

@@ -24,7 +24,7 @@ const myFileWithThreeClasses = result.getFile(f => f.classes.length === 3);
 These are the helper methods currently available on this object:
 
 * `.getFileOfDefinition(def)` - Gets the file a definition is located in
-* `.getFileAndNamespacesToDefinition(def)` - Returns the file a definition is located in, along with an array of namespaces that the definition could be nested under in order.
+* `.getFileAndNamespacesToDefinition(def)` - Returns the file a definition is located in, along with an array of namespaces that the definition is nested under in order (if any).
 * `.getFile(fileName | (def) => boolean)` - Gets a file by it's file name (does a simple endsWith comparison) or by a search function
 * `.addFiles(...)` - For code generation. Allows you to add new files under the result returned.
 

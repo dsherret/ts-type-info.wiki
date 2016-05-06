@@ -1,3 +1,57 @@
+## TsTypeInfo 3.0 (Unreleased)
+
+### Breaking Changes
+
+#### `getInfoFromFiles` now returns an object with a files array property and helper methods
+
+Previously, it would return an array:
+
+```typescript
+const files = TsTypeInfo.getInfoFromFiles(["V:/TestFile1.ts", "V:/TestFile2.ts"]);
+const myClass = files[0].getClass("MyClass");
+```
+
+The problem with this, is that it was kind of annoying to find a file by a file name and there wasn't a guarantee the array index would stay the same for a particular file. Now there are some helper methods for you:
+
+```typescript
+const result = TsTypeInfo.getInfoFromFiles(["V:/TestFile1.ts", "V:/TestFile2.ts"]);
+const myClass = result.getFile("TestFile1.ts").getClass("MyClass");
+
+// or:
+const myFileWithThreeClasses = result.getFile(f => f.classes.length === 3);
+```
+
+These are the helper methods currently available on this object:
+
+* `.getFileOfDefinition(def)` - Gets the file a definition is located in
+* `.getFileAndNamespacesToDefinition(def)` - Returns the file a definition is located in, along with an array of namespaces that the definition could be nested under in order.
+* `.getFile(fileName | (def) => boolean)` - Gets a file by it's file name (does a simple endsWith comparison) or by a search function
+* `.addFiles(...)` - For code generation. Allows you to add new files under the result returned.
+
+#### Constructor parameters are no longer added to properties array
+
+Previously, constructor parameters—ones with a scope—could be found on a class' properties array in addition to being stored as parameters in the constructor:
+
+```typescript
+class MyClass {
+    constructor(public prop: string) {
+    }
+}
+
+// the above class would have the information:
+myClass.constructor.parameters[0]; // { name: "prop", scope: ClassConstructorParameterScope.Public, ...etc...}
+myClass.properties[0]; // { name: "prop", isConstructorParameter: true, ...etc... }
+```
+
+Now the `isConstructorParameter` property is gone and the constructor parameters are only stored in the `constructor.parameters` array. The reason this was done is to reduce duplication for code manipulation and generation.
+
+That being said, there is a new helper method that returns all the constructor parameters and properties. I would recommend using this when iterating a class' properties so you don't miss a constructor parameter:
+
+```typescript
+// returns properties on the class and parameters in the constructor with a scope (ex. protected)
+const propsAndConstructorParams = myClass.getPropertiesAndConstructorParameters();
+```
+
 ## TsTypeInfo 2.5
 
 Added all these functions:

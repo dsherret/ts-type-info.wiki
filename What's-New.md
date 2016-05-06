@@ -43,7 +43,7 @@ myClass.constructor.parameters[0]; // { name: "prop", scope: ClassConstructorPar
 myClass.properties[0]; // { name: "prop", isConstructorParameter: true, ...etc... }
 ```
 
-Now the `isConstructorParameter` property is gone and the constructor parameters are only stored in the `constructor.parameters` array. The reason this was done is to reduce duplication for code manipulation and generation.
+Now the `isConstructorParameter` property is gone and the constructor parameters are only stored in the `constructor.parameters` array. The reason this was done is to reduce duplication for code generation.
 
 That being said, there is a new helper method that returns all the constructor parameters and properties. I would recommend using this when iterating a class' properties so you don't miss a constructor parameter:
 

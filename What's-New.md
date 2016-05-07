@@ -1,4 +1,4 @@
-## TsTypeInfo 3.0 (Unreleased)
+## TsTypeInfo 3.0
 
 ### Breaking Changes
 

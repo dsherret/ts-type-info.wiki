@@ -23,6 +23,7 @@ Taking a look at [the definition file](https://github.com/dsherret/ts-type-info/
     * Return types
     * Parameters
     * Overload signatures
+    * Is async
 * Import / re-export statements
 * Interface
     * Type parameters
@@ -39,7 +40,6 @@ Taking a look at [the definition file](https://github.com/dsherret/ts-type-info/
 ## TODO
 
 - Property destructuring ([#31](../issues/31))
-- Async ([#55](../issues/55))
 - Item order ([#113](../issues/113))
 
 If there's something you really want then open up an [issue](https://github.com/dsherret/ts-type-info/issues) on github or help contribute!

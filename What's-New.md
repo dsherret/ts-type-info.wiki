@@ -1,3 +1,8 @@
+## TsTypeInfo 3.1
+
+* Support for user defined type guards
+* Type expressions are no longer incorrectly cached
+
 ## TsTypeInfo 3.0
 
 ### Breaking Changes

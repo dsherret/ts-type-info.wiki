@@ -1,3 +1,13 @@
+## TsTypeInfo 3.2
+
+* `const` enum support
+* Destructuring parameters support
+* `setTypeExpression`, `setDefaultExpression`, `setReturnTypeExpression` manipulation methods
+* `GlobalDefinition` - `addDefinitionAsImportToFile` method
+* `FileDefinition` - `getModuleSpecifierToFile` method
+
+[Issues](https://github.com/dsherret/ts-type-info/issues?q=milestone%3A%22Version+3.2%22).
+
 ## TsTypeInfo 3.1
 
 * Support for user defined type guards

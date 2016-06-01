@@ -6,7 +6,7 @@
 * `GlobalDefinition` - `addDefinitionAsImportToFile` method
 * `FileDefinition` - `getModuleSpecifierToFile` method
 
-[Issues](https://github.com/dsherret/ts-type-info/issues?q=milestone%3A%22Version+3.2%22).
+[Issues](https://github.com/dsherret/ts-type-info/issues?q=milestone%3A%22Version+3.2%22)
 
 ## TsTypeInfo 3.1
 

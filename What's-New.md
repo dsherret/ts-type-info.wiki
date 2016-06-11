@@ -1,3 +1,24 @@
+## TsTypeInfo 4.0
+
+### Breaking Changes
+
+* All `typeExpression`-like names are now just `type`
+* Removed `TypeExpressionDefinition`
+* Plural add methods are now singular and return the created definition. Example: `namespaceDef.addFunctions({ ... }, { ...}, ...)` is now `const functionDef = namespaceDef.addFunction({ ... });`
+
+### New Features
+
+* Lots of improvements to `type`
+    * `arrayElementType`
+    * `intersectionTypes`
+    * `unionTypes`
+    * `isArray()`
+    * `getAllDefinitions()`
+* Supports generators—`isGenerator`
+* Allow specifying indentation for writing
+
+[Issues](https://github.com/dsherret/ts-type-info/issues?q=milestone%3A%22Version+4.0%22)
+
 ## TsTypeInfo 3.2
 
 * `const` enum support

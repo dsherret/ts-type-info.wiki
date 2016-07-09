@@ -5,7 +5,7 @@
 * [#169](../issues/156) - `GlobalDefinition` - `renameDefinitionAs(def, newName)` can be used to rename a name everywhere it's used
 * [#113](../issues/113) - The order of a definition as a child of a module or file is stored in the `order` property. You can change the order of a definition in a module/file by using `setDefintionOrder(definition: ModuleMemberDefinition, order: number)`, which might be useful when writing a file.
 
-[Issues](https://github.com/dsherret/ts-type-info/issues?q=milestone%3A%22Version+4.1%22)
+[Issues](../milestone/26)
 
 ## TsTypeInfo 4.0
 

@@ -1,3 +1,14 @@
+## TsTypeInfo 5.0
+
+* Various improvements to imports and re-exports.
+* [#169](../issues/169) - `renameDefinitionAs` bug fixes.
+
+### Breaking Changes
+
+* [#171][../issues/171) - `ImportDefinition.namedImports` and `ReExportDefinition.namedImports` now has a `name` and `alias` property instead of an `importName/exportName` property.
+
+[Issues](../milestone/27?closed=1)
+
 ## TsTypeInfo 4.1
 
 * [#132](../issues/132) - `InterfaceDefinition / ClassDefinition` - `addExtends / addImplements` now accepts an interface or class.

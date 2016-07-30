@@ -5,7 +5,7 @@
 
 ### Breaking Changes
 
-* [#171][../issues/171) - `ImportDefinition.namedImports` and `ReExportDefinition.namedImports` now has a `name` and `alias` property instead of an `importName/exportName` property.
+* [#171](../issues/171) - `ImportDefinition.namedImports` and `ReExportDefinition.namedImports` now has a `name` and `alias` property instead of an `importName/exportName` property.
 
 [Issues](../milestone/27?closed=1)
 

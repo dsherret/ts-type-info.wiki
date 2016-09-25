@@ -1,3 +1,25 @@
+## TsTypeInfo 6.0
+
+* TypeScript 2.0 support
+    * [#160](../issues/160) - Readonly modifier
+    * [#173](../issues/173) - Abstract properties
+    * [#174](../issues/174) - Constructor visibility
+    * [#175](../issues/175) - `this` type for functions
+    * [#178](../issues/178) - Update compiler options index signature for TS 2.0.
+* [#172](../issues/172) - Definition file supports strict null checks
+
+### Breaking Changes
+
+* [#176](../issues/176) - Improved get and set accessor support. There is now a `kind` property which can be used to tell if a property has a get accessor, set accessor, or both.
+* [#183](../issues/183) - TypeDefinition - Fix text and add node property.
+* [#189](../issues/189) - Remove user-defined type guards found on every definition.
+
+## Bug Fixes
+
+* [#182](../issues/182) - Fix enum definitions to show up in definitions array on a type when the type is an enum.
+
+[Issues](../milestone/28?closed=1)
+
 ## TsTypeInfo 5.0
 
 * Various improvements to imports and re-exports.

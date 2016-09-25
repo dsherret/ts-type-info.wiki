@@ -10,7 +10,7 @@
 
 ### Breaking Changes
 
-* [#176](../issues/176) - Improved get and set accessor support. There is now a `kind` property which can be used to tell if a property has a get accessor, set accessor, or both. **IMPORTANT:** The `isReadonly` now indicates the readonly modifier (this was unfortunate).
+* [#176](../issues/176) - Improved get and set accessor support. There is now a `kind` property which can be used to tell if a property has a get accessor, set accessor, or both. **IMPORTANT:** The `isReadonly` now indicates the readonly modifier.
 * [#183](../issues/183) - TypeDefinition - Fix text and add node property.
 * [#189](../issues/189) - Remove user-defined type guards found on every definition.
 

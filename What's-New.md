@@ -1,3 +1,14 @@
+## TsTypeInfo 6.1
+
+* [#185](../issues/185) - Add flag to include typescript compiler nodes ([See readme](https://github.com/dsherret/ts-type-info/tree/2c1a50d5849187505dcd08fa859889e5e2c3df70#include-tsnodes)).
+* [#196](../issues/196) - Support overloads for constructors.
+
+### Bug fixes
+
+* [#198](../issues/198) - Get methods should be Def | null for strict null checks.
+* [#199](../issues/199) - Destructuring parameters doesn't work if no explicit type is provided.
+* [#200](../issues/200) - Destructuring parameters as readonly doesn't work.
+
 ## TsTypeInfo 6.0
 
 * TypeScript 2.0 support

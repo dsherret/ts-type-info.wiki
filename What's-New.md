@@ -9,6 +9,8 @@
 * [#199](../issues/199) - Destructuring parameters doesn't work if no explicit type is provided.
 * [#200](../issues/200) - Destructuring parameters as readonly doesn't work.
 
+[Issues](../milestone/29?closed=1)
+
 ## TsTypeInfo 6.0
 
 * TypeScript 2.0 support

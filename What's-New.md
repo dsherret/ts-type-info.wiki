@@ -25,7 +25,7 @@
 * [#183](../issues/183) - TypeDefinition - Fix text and add node property.
 * [#189](../issues/189) - Remove user-defined type guards found on every definition.
 
-## Bug Fixes
+### Bug Fixes
 
 * [#182](../issues/182) - Fix enum definitions to show up in definitions array on a type when the type is an enum.
 

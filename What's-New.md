@@ -3,7 +3,7 @@
 * [#206](../issues/206) - Add ability to use tsconfig.json for compiler options.
 * [#210](../issues/210) - Allow passing in custom compiler host.
 * [#207](../issues/207) - Support baseUrl and paths.
-* [#180](../issues/180) - Allow to extract doc strings.
+* [#180](../issues/180) - Documentation comment support.
 
 ### Bug fixes
 

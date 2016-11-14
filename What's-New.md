@@ -1,3 +1,16 @@
+## TsTypeInfo 6.2
+
+* [#206](../issues/206) - Add ability to use tsconfig.json for compiler options.
+* [#210](../issues/210) - Allow passing in custom compiler host.
+* [#207](../issues/207) - Support baseUrl and paths.
+* [#180](../issues/180) - Allow to extract doc strings.
+
+### Bug fixes
+
+* [#203](../issues/203) - Fix decorator writing.
+
+[Issues](../milestone/30?closed=1)
+
 ## TsTypeInfo 6.1
 
 * [#185](../issues/185) - Add flag to include typescript compiler nodes ([See readme](https://github.com/dsherret/ts-type-info/tree/2c1a50d5849187505dcd08fa859889e5e2c3df70#include-tsnodes)).

@@ -8,6 +8,7 @@
 ### Bug fixes
 
 * [#203](../issues/203) - Fix decorator writing.
+* [#221](../issues/221) - v6.2.2 - Fix: Multiline/multiple variable declarations yield only first declaration. (Thanks to  @michaelneu for the fix)
 
 [Issues](../milestone/30?closed=1)
 

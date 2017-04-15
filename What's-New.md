@@ -1,3 +1,23 @@
+## TsTypeInfo 7.0
+
+* [#218](../issues/218) - Method and function signatures in an ambient context will have a generated implementation signature - Breaking change
+* [#151](../issues/151) - TypeDefinition manipulation improvements.
+* [#228](../issues/228) - Update getInfoFromString to not use a temporary file.
+* [#227](../issues/227) - Use TS 2.2 compiler.
+* [#212](../issues/212) - Add `setUserDefinedTypeGuard`.
+
+### Bug fixes
+
+There are a lot of bug fixes in this release that are unfortunately undocumented because I originally had the idea to split up code generation into a separate library, fixed a bunch of issue, then decided not to do that and merged it back here.
+
+* [#235](../issues/235) - Fix interface documentation generation.
+* [#230](../issues/230) - `userDefinedTypeGuard` should exist on `CallSignatureDefinition`.
+* [#221](../issues/221) - Fix some writers incorrectly writing declare keyword before export.
+* [#215](../issues/215) - Fix `ClassConstructorStructure` to extend `OverloadSignaturedStructure`.
+* [#216](../issues/216) - Fix `indexSignatures` missing from `InterfaceStructure`.
+
+[Issues](../milestone/31?closed=1)
+
 ## TsTypeInfo 6.2
 
 * [#206](../issues/206) - Add ability to use tsconfig.json for compiler options.
@@ -8,7 +28,7 @@
 ### Bug fixes
 
 * [#203](../issues/203) - Fix decorator writing.
-* [#221](../issues/221) - v6.2.2 - Fix: Multiline/multiple variable declarations yield only first declaration. (Thanks to  @michaelneu for the fix)
+* [#221](../issues/221) - v6.2.2 - Fix: Multiline/multiple variable declarations yield only first declaration. (Thanks to  [@michaelneu](https://github.com/michaelneu) for the fix)
 
 [Issues](../milestone/30?closed=1)
 

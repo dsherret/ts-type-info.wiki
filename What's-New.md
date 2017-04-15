@@ -15,6 +15,7 @@ There are a lot of bug fixes in this release that are unfortunately undocumented
 * [#221](../issues/221) - Fix some writers incorrectly writing declare keyword before export.
 * [#215](../issues/215) - Fix `ClassConstructorStructure` to extend `OverloadSignaturedStructure`.
 * [#216](../issues/216) - Fix `indexSignatures` missing from `InterfaceStructure`.
+* [#220](../issues/220) - Fix decorators to always use fully qualified name.
 
 [Issues](../milestone/31?closed=1)
 
